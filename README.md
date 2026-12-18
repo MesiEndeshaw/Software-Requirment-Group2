@@ -6,12 +6,11 @@
 
 | Item | Details |
 |---|---|
-| Project Title | Group 8 Event Management System (Multi-Tenant SaaS Platform) |
-| Document Type | Software Requirements Specification (IEEE-style, following the course outline) |
+| Project Title | Group 8 Event Management System  |
+| Document Type | Software Requirements Specification |
 | Course | Fundamentals of Software Engineering |
 | Academic Level | 2nd Year, 1st Semester |
 | Instructor | Adane B |
-| Document Version | 2.0 (revised from the Group 8 SRS of the previous course) |
 | Submission Date | [To be confirmed by the group] |
 | Submission Method | GitHub repository link |
 
