@@ -46,7 +46,6 @@ We, the members of Group 2, declare that this Software Requirements Specificatio
 
 We thank our instructor, Adane B, for the guidance and the course outline that shaped this document. We also thank Debre Berhan University, the College of Computing, and the Department of Software Engineering for the learning environment, and the instructor of the earlier Requirement Engineering course for feedback on the first version of this SRS.
 
-> **To be confirmed:** The group should adjust this section to name the people who actually supported the work.
 
 ## Abstract
 
@@ -240,7 +239,6 @@ The following items were listed only as future enhancements in the previous SRS 
 - Multi-language support and localization.
 - An AI voice assistant for event planning.
 
-> **To be confirmed:** The previous SRS does not state which payment gateways will actually be implemented. It lists Stripe, PayPal, Telebirr, and CBE as examples of dependencies. The group must decide which of these are in scope for the first release.
 
 ---
 
@@ -346,7 +344,6 @@ The EMS provides the following major functions. Detailed requirements are in Cha
 
 ## 2.6 Stakeholder Identification
 
-> **To be confirmed:** The previous SRS does not contain a stakeholder analysis. The table below is derived from its user classes and business goals. The group should review the interest and influence levels.
 
 **Table 2.2: Stakeholders**
 
@@ -364,7 +361,6 @@ The EMS provides the following major functions. Detailed requirements are in Cha
 
 ## 2.7 Requirement Elicitation Methods
 
-> **To be confirmed:** The previous SRS does not state how its requirements were gathered. The methods below are the ones appropriate for this project. The group must tick only those it actually used and describe the real results.
 
 | Method | Purpose in this Project | Used by Group 8 |
 |---|---|---|
@@ -644,7 +640,7 @@ flowchart LR
 | Payment Gateway | External, secondary | Third-party service that processes payments. | Make Payment |
 | Email and SMS Service | External, secondary | Third-party service that delivers messages. | Send Newsletter, notifications |
 
-> **To be confirmed:** The exact permissions of the Team Member are not defined in the previous SRS ("limited permissions based on assigned roles"). The group should define them.
+
 
 ## 4.3 Detailed Use Case Descriptions
 
@@ -937,7 +933,7 @@ classDiagram
 
 *Figure 4.6: Class diagram.*
 
-> **Design points to confirm** (see Section 5.6): the Payment class needs a ticket reference, but a ticket is issued only after payment; the EventVendor class has no assignment status; the Vendor class has no tenant reference.
+
 
 ---
 
@@ -1016,7 +1012,7 @@ Each requirement is checked against these criteria.
 | NFR-10 to NFR-14 | Section 5.3 | Security and privacy; BG-09 | All | BR-01, BR-03 | AT-02, AT-03, AT-16 |
 | NFR-15 to NFR-22 | Sections 5.4 to 5.7, 7.3, 8.1 | Scalability, usability, maintainability, portability; BG-07 | All | None | Inspection and non-functional tests |
 
-> **Open item:** No acceptance test is written yet for the AI features (FR-42 to FR-45), because the previous SRS does not state expected accuracy or behaviour. The group must define these before testing.
+
 
 ## 5.6 Requirement Consistency and Completeness
 
