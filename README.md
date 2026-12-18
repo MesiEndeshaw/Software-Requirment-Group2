@@ -1,4 +1,4 @@
-# Group 8 Event Management System
+# Group 2 Event Management System
 
 ### Software Requirements Specification (SRS)
 
@@ -6,7 +6,7 @@
 
 | Item | Details |
 |---|---|
-| Project Title | Group 8 Event Management System  |
+| Project Title | Group 2 Event Management System  |
 | Document Type | Software Requirements Specification |
 | Course | Fundamentals of Software Engineering |
 | Academic Level | 2nd Year, 1st Semester |
@@ -14,7 +14,7 @@
 | Submission Date | [To be confirmed by the group] |
 | Submission Method | GitHub repository link |
 
-### Group 8 Members
+### Group 2 Members
 
 | No. | Name | Student ID |
 |---|---|---|
@@ -30,7 +30,7 @@
 
 ## Declaration
 
-We, the members of Group 8, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 8 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
+We, the members of Group 2, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 8 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
 
 | Name | Student ID |
 |---|---|
@@ -50,7 +50,7 @@ We thank our instructor, Adane B, for the guidance and the course outline that s
 
 ## Abstract
 
-The Group 8 Event Management System (EMS) is a cloud-based, multi-tenant Software-as-a-Service (SaaS) platform for planning, managing, and analysing events such as conferences, weddings, concerts, and exhibitions. Current practice relies on spreadsheets, phone calls, and disconnected tools, which leads to duplicated effort, errors, and poor coordination between organizers, vendors, and attendees. The proposed system centralizes event creation, vendor management, attendee registration, QR-code ticketing, online payment, notifications, newsletters, dashboards, and AI-assisted planning in one platform, with strict data isolation between organizations (tenants).
+The Group 2 Event Management System (EMS) is a cloud-based, multi-tenant Software-as-a-Service (SaaS) platform for planning, managing, and analysing events such as conferences, weddings, concerts, and exhibitions. Current practice relies on spreadsheets, phone calls, and disconnected tools, which leads to duplicated effort, errors, and poor coordination between organizers, vendors, and attendees. The proposed system centralizes event creation, vendor management, attendee registration, QR-code ticketing, online payment, notifications, newsletters, dashboards, and AI-assisted planning in one platform, with strict data isolation between organizations (tenants).
 
 This SRS specifies 53 functional requirements, a set of measurable non-functional requirements, 10 business rules, and 8 detailed use cases. It also contains system models (use case, sequence, activity, and class diagrams), requirement validation and verification activities, acceptance test scenarios, and a requirements traceability matrix.
 
