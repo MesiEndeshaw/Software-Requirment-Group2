@@ -2,7 +2,7 @@
 
 ### Software Requirements Specification (SRS)
 
-**Debre Berhan University | College of Computing | Department of Software Engineering**
+**Debre Berhan University | College of Computing | Information System**
 
 | Item | Details |
 |---|---|
