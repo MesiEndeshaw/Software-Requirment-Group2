@@ -11,7 +11,7 @@
 | Course | Fundamentals of Software Engineering |
 | Academic Level | 2nd Year, 1st Semester |
 | Instructor | Adane B |
-| Submission Date | [12/04/2019] |
+| Submission Date | 12/04/2019 |
 | Submission Method | https://github.com/MesiEndeshaw/Software-Requirment-Group2/edit/main/README.md|
 
 ### Group 2 Members
