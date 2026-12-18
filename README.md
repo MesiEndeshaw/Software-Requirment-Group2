@@ -32,13 +32,15 @@
 
 We, the members of Group 8, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 8 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
 
- | Name | Student ID |
- | Atsedewayn Sergo | DBU1802184 |
+| Name | Student ID |
+|---|---|
+| Atsedewayn Sergo | DBU1802184 |
  | Eyerusalem Adugna | DBU1801890 |
  | Eyerusalem Mebratu | DBU1801893 |
- | Genet Negash | DBU1801924 |
+| Genet Negash | DBU1801924 |
  | Fikirte Terefe | DBU1802340 |
- | Meseret Endeshaw | DBU1802607 |
+| Meseret Endeshaw | DBU1802607 |
+
 
 ## Acknowledgment
 
