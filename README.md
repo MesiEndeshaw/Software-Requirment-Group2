@@ -185,7 +185,7 @@ The EMS addresses these problems with one secure, centralized platform.
 
 ### 1.4.1 General Objective
 
-To design and develop a secure, scalable, and intelligent SaaS platform that enables efficient planning, management, and analysis of events by automating core event processes and improving collaboration among organizers, vendors, and attendees.
+To design and develop a secure, scalable, and intelligent SaaS-based Event Management System.
 
 ### 1.4.2 Specific Objectives
 
