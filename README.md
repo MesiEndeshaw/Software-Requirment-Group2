@@ -18,12 +18,13 @@
 
 | No. | Name | Student ID |
 |---|---|---|
-| 1 | Altaseb Chernet | DBU1601522 |
-| 2 | Muluken Kassaw | DBU1601540 |
-| 3 | Yohannis Birhane | DBU1601767 |
-| 4 | Yonas Getaw | DBU1601772 |
+| 1 | Atsedewayn Sergo | DBU1802184 |
+| 2 | Eyerusalem Adugna | DBU1801890 |
+| 3 | Eyerusalem Mebratu | DBU1801893 |
+| 4 | Genet Negash | DBU1801924 |
+| 5 | Fikirte Terefe | DBU1802340 |
+| 6 | Meseret Endeshaw | DBU1802607 |
 
-> **Note:** The student ID of Yonas Getaw appeared as "D U1601772" in the earlier document. It is written here as DBU1601772 and must be confirmed by the group.
 
 ---
 
@@ -31,12 +32,13 @@
 
 We, the members of Group 8, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 8 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
 
-| Name | Student ID | Signature | Date |
-|---|---|---|---|
-| Altaseb Chernet | DBU1601522 | | |
-| Muluken Kassaw | DBU1601540 | | |
-| Yohannis Birhane | DBU1601767 | | |
-| Yonas Getaw | DBU1601772 | | |
+ | Name | Student ID |
+ | Atsedewayn Sergo | DBU1802184 |
+ | Eyerusalem Adugna | DBU1801890 |
+ | Eyerusalem Mebratu | DBU1801893 |
+ | Genet Negash | DBU1801924 |
+ | Fikirte Terefe | DBU1802340 |
+ | Meseret Endeshaw | DBU1802607 |
 
 ## Acknowledgment
 
