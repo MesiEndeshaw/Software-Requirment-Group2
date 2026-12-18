@@ -30,7 +30,7 @@
 
 ## Declaration
 
-We, the members of Group 2, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 8 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
+We, the members of Group 2, declare that this Software Requirements Specification is our own work. It is based on the earlier Group 2 SRS for the Event Management System and has been revised according to the course outline provided by the instructor. All sources used are listed in the References section.
 
 | Name | Student ID |
 |---|---|
@@ -44,7 +44,7 @@ We, the members of Group 2, declare that this Software Requirements Specificatio
 
 ## Acknowledgment
 
-We thank our instructor, Adane B, for the guidance and the course outline that shaped this document. We also thank Debre Berhan University, the College of Computing, and the Department of Software Engineering for the learning environment, and the instructor of the earlier Requirement Engineering course for feedback on the first version of this SRS.
+We thank our instructor, Adane B, for the guidance and the course outline that shaped this document. We also thank Debre Berhan University, the College of Computing, and the Department of information systems for the learning environment, and the instructor of the earlier Requirement Engineering course for feedback on the first version of this SRS.
 
 
 ## Abstract
@@ -166,7 +166,7 @@ The document follows the structure required in the course outline for Fundamenta
 
 Events such as conferences, weddings, concerts, and exhibitions involve many parties: the organizing company, its staff, service vendors (for example catering, sound, and decoration), and the attendees. Organizers usually coordinate these parties with spreadsheets, phone calls, and separate tools. Information is spread across many places, which makes planning, vendor coordination, ticket sales, and reporting slow and error-prone.
 
-The Group 8 EMS replaces these manual and semi-automated methods with a single cloud-based platform. It is designed as a multi-tenant SaaS product, meaning several organizations can use the same platform while their data remains separate. The platform is expected to generate revenue through subscriptions.
+The Group 2 EMS replaces these manual and semi-automated methods with a single cloud-based platform. It is designed as a multi-tenant SaaS product, meaning several organizations can use the same platform while their data remains separate. The platform is expected to generate revenue through subscriptions.
 
 ## 1.3 Problem Statement
 
