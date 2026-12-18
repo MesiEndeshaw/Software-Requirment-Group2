@@ -158,7 +158,7 @@ This SRS specifies 53 functional requirements, a set of measurable non-functiona
 
 ## 1.1 Introduction
 
-This document is the Software Requirements Specification (SRS) of the **Group 8 Event Management System (EMS)**. It describes what the system shall do, who will use it, and the constraints under which it will be built. It is intended for the project team, the course instructor, and any reader who needs to understand the system's requirements before design and implementation.
+This document is the Software Requirements Specification (SRS) of the **Group 2 Event Management System (EMS)**. It describes what the system shall do, who will use it, and the constraints under which it will be built. It is intended for the project team, the course instructor, and any reader who needs to understand the system's requirements before design and implementation.
 
 The document follows the structure required in the course outline for Fundamentals of Software Engineering and applies IEEE 29148 principles where they fit: each requirement has a unique identifier, is stated in a verifiable way, and is traceable to a source and to a test.
 
